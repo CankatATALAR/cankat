@@ -1,0 +1,30 @@
+package ecommerce.cankat.dto;
+
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Pattern;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class UserUpdateRequestDTO {
+
+    @NotBlank(message = "Name is required")
+    private String firstName;
+
+    @NotBlank(message = "Last name is required")
+    private String lastName;
+
+    @Email(message = "Enter a valid email")
+    @NotBlank(message = "Email is required")
+    private String email;
+
+    @Pattern(
+            regexp = "^(?=.*[A-Za-z])(?=.*\\d)[A-Za-z\\d]{6,}$",
+            message = "Şifre en az 6 karakterli olmalı ve en az bir harf ile bir rakam içermelidir"
+    )
+    private String password;
+}
