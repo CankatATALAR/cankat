@@ -1,0 +1,80 @@
+<!--DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Giriş Yap</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <h2>Giriş Yap</h2>
+    <div id="result">
+        <label id="messages"></label>
+    </div>
+    <form id="loginForm">
+        <input type="email" name="email" placeholder="Email" required><br>
+        <input type="password" name="password" placeholder="Şifre" required><br>
+        <button id="btnLogin" type="submit">Giriş Yap</button>
+    </form>
+</body>-->
+
+<!--<script>
+    // document ready sayfa ilk yuklendıgınde yapılacak islemler yazılır.
+    $(document).ready(function(){
+        $('#btnLogin').on("click", function(event) {
+            event.preventDefault();
+            login();
+        });
+        //$('#btnClear').on("click", doClear);
+        //$('#btnSave').on("click", doSave);
+   
+    });
+
+    function login(){
+        const formData = {
+            email: $('input[name=email]').val(),
+            password: $('input[name=password]').val()
+        };
+
+        $.ajax({
+            url: 'http://localhost:8080/api/auth/login',
+            method: 'POST',
+            contentType: 'application/json',
+            data: JSON.stringify(formData),
+            success: function(response) {
+                $('#messages').text('Giriş başarılı');
+                console.log(response);
+            },
+            error: function(xhr) {
+                $('#messages').text('Hata: ' + (xhr.responseJSON.message || 'Giriş başarısız oldu'));
+                console.error(xhr);
+            },
+        })
+    }    
+ </script>-->
+
+<!--<script>
+        $('#loginForm').on('submit', function(event) {
+            event.preventDefault();
+
+            const formData = {
+                email: $('input[name=email]').val(),
+                password: $('input[name=password]').val()
+            };
+
+            $.ajax({
+                url: 'http://localhost:8080/api/auth/login',
+                method: 'POST',
+                contentType: 'application/json',
+                data: JSON.stringify(formData),
+                success: function(response) {
+                    $('#result').text('Giriş başarılı');
+                    console.log(response);
+                },
+                error: function(xhr) {
+                    $('#result').text('Hata: ' + (xhr.responseJSON.message || 'Giriş başarısız oldu'));
+                    console.error(xhr);
+                },
+            })
+        })
+    </script>
+</html>-->
