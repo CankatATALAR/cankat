@@ -1,0 +1,68 @@
+# -----------------------------------
+# Backend (Java, Maven, IDE)
+# -----------------------------------
+
+# Maven target klasörü
+backend/target/
+# Maven Wrapper jar dosyası
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+backend/.idea/
+backend/*.iml
+backend/*.iws
+backend/*.ipr
+
+# STS (Spring Tool Suite)
+backend/.apt_generated
+backend/.classpath
+backend/.factorypath
+backend/.project
+backend/.settings
+backend/.springBeans
+backend/.sts4-cache
+
+# NetBeans
+backend/nbproject/private/
+backend/nbbuild/
+backend/dist/
+backend/nbdist/
+backend/.nb-gradle/
+backend/build/
+
+# VS Code
+.vscode/
+
+# Log dosyaları
+*.log
+
+# -----------------------------------
+# Frontend (Node.js, React)
+# -----------------------------------
+
+# Node modules klasörü
+frontend/node_modules/
+# Yarn Plug'n'Play
+frontend/.pnp
+frontend/.pnp.js
+
+# Test coverage
+frontend/coverage/
+
+# Production build klasörü
+frontend/build/
+
+# Environment dosyaları
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# MacOS sistem dosyaları
+.DS_Store
+
+# NPM / Yarn log dosyaları
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
